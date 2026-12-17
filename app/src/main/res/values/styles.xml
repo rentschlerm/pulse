@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="pulse_blue">#2340D8</color>
+    <style name="PulseTheme" parent="@android:style/Theme.Material.NoActionBar.Fullscreen">
+        <item name="android:windowBackground">@color/pulse_blue</item>
+        <item name="android:statusBarColor">@color/pulse_blue</item>
+        <item name="android:navigationBarColor">@color/pulse_blue</item>
+    </style>
+</resources>
